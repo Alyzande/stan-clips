@@ -7,7 +7,7 @@ without republishing the app.
 
 - Paths match the app's clip slots, e.g. `stan/standard-reactions/jaw-drop.mp4`.
 - Every clip: 720×960 (3:4), H.264 main, no sound, cropped from Google Flow's 9:16 output.
-- Don't edit `clips.json` by hand. From the app repo: `npm run clips -- add <source.mp4> <app path> [--top=N]`,
+- Don't edit `clips.json` or `index.html` (the progress page) by hand. From the app repo: `npm run clips -- add <source.mp4> <app path> [--top=N]`,
   `npm run clips -- index`, `npm run clips -- status` (the app repo expects this checkout at `../stan-clips`).
 - Originals stay in the household's Google Drive (`stan_animated`).
 
