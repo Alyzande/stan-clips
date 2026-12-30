@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:59:40.475Z",
+ "generated": "2026-12-30T00:35:38.918Z",
  "clips": [
   [
    "stan/standard-reactions/approving-nod.mp4",
@@ -8,6 +8,14 @@
   [
    "stan/standard-reactions/confetti-toss.mp4",
    "ccb1d80f92a9"
+  ],
+  [
+   "stan/standard-reactions/happy-jig.mp4",
+   "ef932321ae0a"
+  ],
+  [
+   "stan/standard-reactions/hat-toss.mp4",
+   "278c0a51236d"
   ],
   [
    "stan/standard-reactions/jaw-drop.mp4",
@@ -26,8 +34,16 @@
    "1599c729104f"
   ],
   [
+   "stan/standard-reactions/shield-raised.mp4",
+   "e0bc7c924fee"
+  ],
+  [
    "stan/standard-reactions/spectacles.mp4",
    "2773019af396"
+  ],
+  [
+   "stan/standard-reactions/sword-salute.mp4",
+   "d49e8319d467"
   ],
   [
    "stan/standard-reactions/trumpet-fanfare.mp4",
