@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-30T00:38:59.427Z",
+ "generated": "2026-12-31T22:37:36.038Z",
  "clips": [
   [
    "stan/standard-reactions/approving-nod.mp4",
    "1b06f660f5a3"
+  ],
+  [
+   "stan/standard-reactions/broom-dance.mp4",
+   "038c65e5cbf7"
+  ],
+  [
+   "stan/standard-reactions/cat-cuddle.mp4",
+   "15b8fbbd6f2d"
   ],
   [
    "stan/standard-reactions/confetti-toss.mp4",
@@ -38,12 +46,20 @@
    "e0bc7c924fee"
   ],
   [
+   "stan/standard-reactions/sock-puppet.mp4",
+   "d36e2931e883"
+  ],
+  [
    "stan/standard-reactions/spectacles.mp4",
    "2773019af396"
   ],
   [
    "stan/standard-reactions/sword-salute.mp4",
    "d49e8319d467"
+  ],
+  [
+   "stan/standard-reactions/tea-sip.mp4",
+   "eaaa23ba3261"
   ],
   [
    "stan/standard-reactions/trumpet-fanfare.mp4",
